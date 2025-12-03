@@ -1,0 +1,19 @@
+Configuratron:
+  preload: True
+
+use_gpu: False
+deep1010: False
+
+datasets:
+  sleepedf_100Hz_new:
+    name: "sleepedf_100Hz_new"
+    toplevel: "/work/pollydilab24/SeqCLR_data/Preprocess_SC-20_100Hz_New/"
+    events: {'-1': -1, 'Sleep stage W': 0, 'Sleep stage 1': 1, 'Sleep stage 2': 2, 'Sleep stage 3': 3, 'Sleep stage 4': 3, 'Sleep stage R': 4}
+    tmin: 0
+    tlen: 30
+    val_size: 0.2
+    test_size: 0.2
+    chunk_duration: 30
+    exclude_channels: ['Event marker']
+    preload: False
+    picks: ['Fpz', 'Pz']

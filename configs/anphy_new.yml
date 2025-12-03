@@ -1,0 +1,18 @@
+Configuratron:
+  preload: True
+
+use_gpu: False
+deep1010: False
+
+datasets:
+  anphy_new:
+    name: "anphy_new"
+    toplevel: "/work/pollydilab24/SeqCLR_data/Preprocess_ANPHY_New/"
+    events: {'L': -1, 'W': 0, 'N1': 1, 'N2': 2, 'N3': 3, 'R': 4} 
+    tmin: 0
+    tlen: 30
+    val_size: 0.2
+    test_size: 0.2
+    chunk_duration: 30
+    preload: False
+    picks: ['C3', 'C4', 'Cz', 'O1', 'O2', 'P3', 'P4', 'Pz', 'F3', 'F4', 'Fpz']

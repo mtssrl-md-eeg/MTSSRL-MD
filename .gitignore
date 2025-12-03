@@ -1,0 +1,22 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cache
+.ipynb_checkpoints/
+.cache/
+
+# OS generated files
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Logs
+*.log
+
+# VSCode settings
+.vscode/
+
+*.txt

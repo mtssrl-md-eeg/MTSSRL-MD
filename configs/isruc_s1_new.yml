@@ -1,0 +1,19 @@
+Configuratron:
+  preload: True
+
+use_gpu: False
+deep1010: False
+
+datasets:
+  isruc_s1_new:
+    name: "isruc_s1_new"
+    toplevel: "/work/pollydilab24/SeqCLR_data/Preprocess_ISRUC_S1_New/"
+    events: {'0': 0, '1': 1, '2': 2, '3': 3, '4': 4}
+    tmin: 0
+    tlen: 30
+    val_size: 0.2
+    test_size: 0.2
+    chunk_duration: 30
+    exclude_channels: ['Event marker']
+    preload: False
+    picks: ['C3', 'C4', 'F3', 'F4', 'O1', 'O2']
